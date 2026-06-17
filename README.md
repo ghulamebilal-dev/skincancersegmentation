@@ -41,6 +41,25 @@ Built with:
 ---
 
 # ⚙️ Setup Instructions
+FINAL FRIEND SETUP GUIDE (CLEAN VERSION)
+📌 1. REQUIREMENTS
+✔ Node.js install karo
+
+https://nodejs.org (LTS version)
+
+Check:
+
+node -v
+npm -v
+✔ PNPM install karo
+npm install -g pnpm
+
+Check:
+
+pnpm -v
+📥 2. PROJECT CLONE
+git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+cd YOUR_REPO
 
 ## 1. Install dependencies
 
